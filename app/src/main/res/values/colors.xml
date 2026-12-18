@@ -1,0 +1,13 @@
+<resources>
+    <color name="bg_canvas">#F5F2EE</color>
+    <color name="bg_sidebar">#EFECE7</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_hero_tint">#FFF3ED</color>
+    <color name="accent_orange">#EA5426</color>
+    <color name="accent_orange_soft">#FDE7DF</color>
+    <color name="status_green">#1E9E5A</color>
+    <color name="status_green_bg">#E6F7EE</color>
+    <color name="text_primary">#1F1C1A</color>
+    <color name="text_secondary">#736B65</color>
+    <color name="divider_soft">#E9E4DD</color>
+</resources>
